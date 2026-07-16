@@ -1,0 +1,6 @@
+{
+  "name": "Mangstoon AI",
+  "description": "줄글 시나리오를 고품질 웹툰 콘티(레이아웃, 연출 설계, 일관된 작화 가이드)로 혁신하는 웹툰 콘티 자동 생성 및 편집 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
